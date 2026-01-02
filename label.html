@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="src/output.css">
+    
+    <title>Formulir Interaktif</title>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen font-sans">
+
+    <div class="bg-white p-8 rounded-xl shadow-lg w-full max-w-md">
+        
+        <h1 class="text-4xl font-bold underline text-center mb-8 text-gray-800">Label HTML</h1>
+        
+        <form id="loginForm" action="">
+            
+            <div class="mb-5">
+                <label for="nama" class="block text-lg font-semibold text-blue-600 mb-2">
+                    Nama Lengkap:
+                </label>
+                <input type="text" id="nama" name="nama" placeholder="Ketik nama di sini..."
+                    class="w-full border-2 border-gray-300 rounded-lg p-3 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition duration-200">
+            </div>
+
+            <div class="mb-6">
+                <label for="email" class="block text-lg font-semibold text-blue-600 mb-2">
+                    Email:
+                </label>
+                <input type="email" id="email" name="email" placeholder="nama@email.com"
+                    class="w-full border-2 border-gray-300 rounded-lg p-3 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition duration-200">
+            </div>
+
+           <button type="submit" 
+    class="w-full bg-blue-600 text-white font-bold text-lg px-4 py-3 rounded-xl shadow-md 
+           transition-all duration-200 ease-in-out
+           hover:bg-blue-700 hover:scale-105 hover:shadow-xl
+           active:scale-95 active:bg-blue-800">
+    Submit Data
+</button>
+
+        </form>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+    
+
+</body>
+</html>

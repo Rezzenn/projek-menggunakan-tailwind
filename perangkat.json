@@ -1,0 +1,22 @@
+[
+    {
+        "nama": "Laptop High-End",
+        "spesifikasi": "Core i7, RAM 16GB, SSD 512GB",
+        "jumlah": "36 Unit"
+    },
+    {
+        "nama": "PC Server",
+        "spesifikasi": "Xeon E5, RAM 64GB",
+        "jumlah": "2 Unit"
+    },
+    {
+        "nama": "Router Mikrotik",
+        "spesifikasi": "RB941-2nD (hap lite)",
+        "jumlah": "10 Unit"
+    },
+    {
+        "nama": "Drawing Tablet",
+        "spesifikasi": "Huion H610 Pro V2",
+        "jumlah": "5 Unit"
+    }
+]
